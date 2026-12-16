@@ -83,12 +83,11 @@ body
 .q-expansion-item 
   &__toggle-icon
     padding-left: 4px
-  &.menu-expandable
-    .q-expansion-item__content
-      border-left: 1px solid var(--card-border-color)
-      margin-left: 21px
-      padding: 0px
-      padding-left: 4px
+  > .q-expansion-item__container:has(.menu-item) > .q-expansion-item__content
+    border-left: 1px solid var(--card-border-color)
+    margin-left: 21px
+    padding: 0px
+    padding-left: 4px
 
 .q-menu 
   padding: 6px

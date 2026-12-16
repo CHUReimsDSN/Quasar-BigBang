@@ -65,4 +65,5 @@ export declare class BigBangTheme {
      * Set props to Quasar's components
      */
     static setPropsByComponent(component: TQuasarComponent, propsName: string, value: unknown): void;
+    static getPropsByComponent(component: TQuasarComponent): Record<string, unknown> | undefined;
 }
